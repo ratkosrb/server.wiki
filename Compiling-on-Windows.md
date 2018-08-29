@@ -45,7 +45,7 @@ Now type ACE_ROOT for name and C:\ACE_wrappers\ for value. Do it again but this 
 
 To download the server code, first open the command prompt, then navigate to the folder you wish to download it in using the "cd" command to change directories. Once you are there type the following to clone the repository.
 
-> git clone -b development http://github.com/lh-server/core
+> git clone -b development http://github.com/vmangos/core
 
 This will make a local copy of the code which you can use to compile the server, but you cannot contribute back any fixes this way. If you wish to be able to make pull requests with your changes, then you need to fork the repository and make a new branch on your fork.
 
